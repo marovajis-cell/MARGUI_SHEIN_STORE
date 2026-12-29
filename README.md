@@ -1,4 +1,3 @@
-# MARGUI_SHEIN_STORE
 <!DOCTYPE html>
 <html lang="es">
 <head>
