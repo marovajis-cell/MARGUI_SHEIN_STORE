@@ -32,7 +32,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;p
 <section class="panel"><h3>Inventario de productos</h3>
 <div class="filters"><input id="search" placeholder="Buscar producto..." oninput="render()"><select id="filter" onchange="render()"><option value="">Todas las categorías</option><option>Camisas</option><option>Pantalones</option><option>Vestidos</option><option>Accesorios</option></select></div>
 <div style="overflow-x:auto"><table><thead><tr><th>Producto</th><th>Categoría</th><th class="mobile-hide">Talla</th><th>Precio</th><th>Unidades</th><th>Estado</th></tr></thead><tbody id="rows"></tbody></table></div>
-<p class="note">Prototipo académico. Los productos mostrados son datos de ejemplo. Esta versión permite visualizar y agregar productos durante la sesión, pero todavía no guarda información en una base de datos ni procesa ventas reales.</p>
+<p class="note">Permite visualizar y agregar productos durante la sesión, pero todavía no guarda información en una base de datos ni procesa ventas reales.</p>
 </section>
 </main>
 <footer>MARGUI SHEIN STORE · Proyecto académico de Ingeniería de Software II</footer>
