@@ -2,7 +2,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MARGUI SHEIN STORE</title>
+<title># ✨ MARGUI SHEIN STORE ✨</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f8f6fa;color:#292536;font-family:Arial,sans-serif}
 header{background:#30243b;color:white;padding:25px 7%}h1{margin:0;font-size:28px}header p{margin:7px 0 0;color:#e6dcec}
