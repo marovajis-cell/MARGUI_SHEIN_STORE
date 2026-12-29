@@ -21,7 +21,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;p
 </style>
 </head>
 <body>
-<header><h1>MARGUI SHEIN STORE</h1><p>Que buscar una prensa no sea un caos</p></header>
+<header><h1>MARGUI SHEIN STORE</h1><p>Que buscar una prenda no sea un caos</p></header>
 <main>
 <section class="intro"><div><h2>Panel de administración</h2><p class="muted">Organiza tus productos y revisa el inventario de tu tienda.</p></div><button onclick="addProduct()">+ Agregar producto</button></section>
 <section class="stats">
